@@ -15,4 +15,5 @@ Custom ROM banners used by automated release scripts for Telegram build posts.
 
 ## Credits
 
-All banners, logos, and artwork belong to their respective owners, designers, and official custom ROM teams.
+All banners(as of now) are beautifully crafted by one and only **Reze** my friend!Many thanks to him.
+checkout his [Github](https://github.com/myreze) & [Telegram](@Shemywifee)
